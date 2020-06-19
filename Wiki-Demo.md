@@ -1,2 +1,3 @@
-# Welcome to the DemoGit wiki!
-##Welcome to the DemoGit
+# Welcome to the DemoGit
+## Welcome to the DemoGit
+### Welcome to the DemoGit
